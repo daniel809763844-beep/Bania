@@ -1,0 +1,6 @@
+{
+  "name": "Punto de Venta de Loterías",
+  "description": "Sistema de Punto de Venta (POS) para Loterías con gestión de jugadas, límites, cierre y tickets térmicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
